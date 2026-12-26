@@ -4,6 +4,8 @@
 
 NoteCraft is a study-notes app that runs in the browser. Upload a text PDF or photos of printed pages, and it organizes them into structured notes with highlighted definitions, key passages, flashcards and a quiz. You can export the result as a formatted PDF or Markdown. It also includes three hand-built sample subjects to show what good study notes look like.
 
+**[Live demo](https://avishkar-gaikwad.netlify.app/projects/notecraft-ai/)**
+
 > Portfolio demonstration project. No AI API or API key is used. Sample subjects and the two sample upload files show **demo content prepared in advance**. Your own uploads are processed by a **rule-based organizer in the browser**, not an LLM.
 
 ![Landing page](docs/screenshots/landing-light.png)
