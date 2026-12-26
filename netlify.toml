@@ -1,0 +1,12 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Clean URLs: serve the app for any path (existing files are still served directly)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
